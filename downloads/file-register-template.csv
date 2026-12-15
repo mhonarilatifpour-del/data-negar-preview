@@ -1,0 +1,2 @@
+file_id,file_name,source_department,owner,reporting_period,update_frequency,primary_key,notes
+F001,sales-january.csv,Sales,Sales manager,1405-10,Monthly,invoice_line_id,Example row - replace with actual metadata
