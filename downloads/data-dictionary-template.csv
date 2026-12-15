@@ -1,0 +1,5 @@
+column_name,meaning,data_type,allowed_values,nullable,unique,source,notes
+invoice_id,Unique invoice identifier,text,,no,no,,
+invoice_date,Date of invoice,YYYY-MM-DD,,no,no,,
+customer_id,Customer identifier,text,,yes,no,,
+net_amount,Net invoice line amount,decimal,,no,no,,
